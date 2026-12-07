@@ -1,0 +1,227 @@
+{
+  "n_maps": 200,
+  "strategies": {
+    "oracle": {
+      "mean": 16.97,
+      "std": 1.223,
+      "ci95": 0.17,
+      "fail_rate": 0.0,
+      "alive_mean": 16.97,
+      "icr": 1.0,
+      "pearson_r": 1.0,
+      "slope_beta": 1.0,
+      "p_value": 0.0
+    },
+    "ce_adaptive": {
+      "mean": 12.715,
+      "std": 3.67,
+      "ci95": 0.509,
+      "fail_rate": 0.05,
+      "alive_mean": 13.384,
+      "icr": 0.5365,
+      "pearson_r": 0.3126,
+      "slope_beta": 0.9378,
+      "p_value": 6.6014488492449175e-06
+    },
+    "ce_conservative": {
+      "mean": 12.14,
+      "std": 3.846,
+      "ci95": 0.533,
+      "fail_rate": 0.065,
+      "alive_mean": 12.984,
+      "icr": 0.4739,
+      "pearson_r": 0.3597,
+      "slope_beta": 1.131,
+      "p_value": 1.6804954819361143e-07
+    },
+    "ce_balanced": {
+      "mean": 11.125,
+      "std": 4.695,
+      "ci95": 0.651,
+      "fail_rate": 0.125,
+      "alive_mean": 12.714,
+      "icr": 0.3633,
+      "pearson_r": 0.4749,
+      "slope_beta": 1.8224,
+      "p_value": 1.2055382433423073e-12
+    },
+    "ce_aggressive": {
+      "mean": 10.285,
+      "std": 5.482,
+      "ci95": 0.76,
+      "fail_rate": 0.19,
+      "alive_mean": 12.698,
+      "icr": 0.2718,
+      "pearson_r": 0.3362,
+      "slope_beta": 1.5066,
+      "p_value": 1.1309523637887267e-06
+    },
+    "fixed": {
+      "mean": 7.79,
+      "std": 5.328,
+      "ci95": 0.738,
+      "fail_rate": 0.28,
+      "alive_mean": 10.819,
+      "icr": 0.0,
+      "pearson_r": 0.275,
+      "slope_beta": 1.1978,
+      "p_value": 8.099664431912392e-05
+    },
+    "greedy": {
+      "mean": 11.615,
+      "std": 4.866,
+      "ci95": 0.674,
+      "fail_rate": 0.125,
+      "alive_mean": 13.274,
+      "icr": 0.4167,
+      "pearson_r": 0.394,
+      "slope_beta": 1.567,
+      "p_value": 7.832715267959827e-09
+    }
+  },
+  "tiers": {
+    "阴间图": {
+      "count": 68,
+      "oracle": {
+        "mean": 15.632,
+        "ci95": 0.169,
+        "fail_rate": 0.0
+      },
+      "ce_adaptive": {
+        "mean": 11.235,
+        "ci95": 0.992,
+        "fail_rate": 0.0882
+      },
+      "ce_conservative": {
+        "mean": 10.412,
+        "ci95": 1.143,
+        "fail_rate": 0.1471
+      },
+      "ce_balanced": {
+        "mean": 8.221,
+        "ci95": 1.347,
+        "fail_rate": 0.2941
+      },
+      "ce_aggressive": {
+        "mean": 7.794,
+        "ci95": 1.406,
+        "fail_rate": 0.3382
+      },
+      "fixed": {
+        "mean": 6.206,
+        "ci95": 1.223,
+        "fail_rate": 0.3676
+      },
+      "greedy": {
+        "mean": 9.382,
+        "ci95": 1.303,
+        "fail_rate": 0.2353
+      }
+    },
+    "普通图": {
+      "count": 69,
+      "oracle": {
+        "mean": 17.0,
+        "ci95": 0.0,
+        "fail_rate": 0.0
+      },
+      "ce_adaptive": {
+        "mean": 13.159,
+        "ci95": 0.704,
+        "fail_rate": 0.029
+      },
+      "ce_conservative": {
+        "mean": 12.42,
+        "ci95": 0.803,
+        "fail_rate": 0.0435
+      },
+      "ce_balanced": {
+        "mean": 11.754,
+        "ci95": 0.827,
+        "fail_rate": 0.058
+      },
+      "ce_aggressive": {
+        "mean": 10.942,
+        "ci95": 1.071,
+        "fail_rate": 0.1159
+      },
+      "fixed": {
+        "mean": 8.217,
+        "ci95": 1.137,
+        "fail_rate": 0.2174
+      },
+      "greedy": {
+        "mean": 12.304,
+        "ci95": 0.891,
+        "fail_rate": 0.058
+      }
+    },
+    "天胡图": {
+      "count": 63,
+      "oracle": {
+        "mean": 18.381,
+        "ci95": 0.129,
+        "fail_rate": 0.0
+      },
+      "ce_adaptive": {
+        "mean": 13.825,
+        "ci95": 0.81,
+        "fail_rate": 0.0317
+      },
+      "ce_conservative": {
+        "mean": 13.698,
+        "ci95": 0.491,
+        "fail_rate": 0.0
+      },
+      "ce_balanced": {
+        "mean": 13.571,
+        "ci95": 0.644,
+        "fail_rate": 0.0159
+      },
+      "ce_aggressive": {
+        "mean": 12.254,
+        "ci95": 1.23,
+        "fail_rate": 0.1111
+      },
+      "fixed": {
+        "mean": 9.032,
+        "ci95": 1.408,
+        "fail_rate": 0.254
+      },
+      "greedy": {
+        "mean": 13.27,
+        "ci95": 1.079,
+        "fail_rate": 0.0794
+      }
+    }
+  },
+  "paired_t_tests_vs_m4": {
+    "ce_conservative": {
+      "mean_diff": 0.575,
+      "t_stat": 1.969,
+      "p_value": 0.05036647593232761
+    },
+    "greedy": {
+      "mean_diff": 1.1,
+      "t_stat": 3.369,
+      "p_value": 0.000904715787428519
+    },
+    "ce_balanced": {
+      "mean_diff": 1.59,
+      "t_stat": 5.093,
+      "p_value": 8.134694838153224e-07
+    },
+    "ce_aggressive": {
+      "mean_diff": 2.43,
+      "t_stat": 6.656,
+      "p_value": 2.674656122345777e-10
+    },
+    "fixed": {
+      "mean_diff": 4.925,
+      "t_stat": 12.023,
+      "p_value": 2.1890629810467405e-25
+    }
+  },
+  "shadow_price_r2": 0.2281,
+  "shadow_price_n": 800
+}
