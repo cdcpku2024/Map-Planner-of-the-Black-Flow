@@ -1,0 +1,949 @@
+{
+  "meta": {
+    "M_maps": 600,
+    "K_reps": 5,
+    "total_games": 21000,
+    "oracle_tightened": 113
+  },
+  "overall": {
+    "oracle": {
+      "mean": 16.729,
+      "std": 1.244,
+      "ci95": 0.045,
+      "fail_rate": 0.0,
+      "alive_mean": 16.729
+    },
+    "ce_adaptive": {
+      "mean": 12.611,
+      "std": 3.346,
+      "ci95": 0.12,
+      "fail_rate": 0.0377,
+      "alive_mean": 13.105
+    },
+    "ce_conservative": {
+      "mean": 11.532,
+      "std": 4.38,
+      "ci95": 0.157,
+      "fail_rate": 0.097,
+      "alive_mean": 12.77
+    },
+    "ce_balanced": {
+      "mean": 10.472,
+      "std": 4.971,
+      "ci95": 0.178,
+      "fail_rate": 0.1553,
+      "alive_mean": 12.398
+    },
+    "ce_aggressive": {
+      "mean": 10.316,
+      "std": 5.217,
+      "ci95": 0.187,
+      "fail_rate": 0.1783,
+      "alive_mean": 12.555
+    },
+    "greedy": {
+      "mean": 11.769,
+      "std": 4.44,
+      "ci95": 0.159,
+      "fail_rate": 0.0997,
+      "alive_mean": 13.071
+    },
+    "fixed": {
+      "mean": 7.579,
+      "std": 5.261,
+      "ci95": 0.188,
+      "fail_rate": 0.2893,
+      "alive_mean": 10.664
+    }
+  },
+  "theme1_anova": {
+    "pool6": {
+      "M": 600,
+      "S": 6,
+      "K": 5,
+      "N": 18000,
+      "ss_total": 435243.78,
+      "components": {
+        "map": {
+          "ss": 111737.02,
+          "df": 599,
+          "ms": 186.539,
+          "f": 15.2,
+          "p": 0.0,
+          "eta2": 0.25672
+        },
+        "strategy": {
+          "ss": 46281.15,
+          "df": 5,
+          "ms": 9256.231,
+          "f": 754.02,
+          "p": 0.0,
+          "eta2": 0.10633
+        },
+        "interaction": {
+          "ss": 100453.61,
+          "df": 2995,
+          "ms": 33.54,
+          "f": 2.73,
+          "p": 0.0,
+          "eta2": 0.2308
+        },
+        "event": {
+          "ss": 176772.0,
+          "df": 14400,
+          "ms": 12.276,
+          "eta2": 0.40614
+        }
+      },
+      "generalized_luck_eta2": 0.66287,
+      "generalized_strategy_eta2": 0.33713
+    },
+    "pool5": {
+      "M": 600,
+      "S": 5,
+      "K": 5,
+      "N": 15000,
+      "ss_total": 316869.04,
+      "components": {
+        "map": {
+          "ss": 91714.72,
+          "df": 599,
+          "ms": 153.113,
+          "f": 12.93,
+          "p": 0.0,
+          "eta2": 0.28944
+        },
+        "strategy": {
+          "ss": 10915.84,
+          "df": 4,
+          "ms": 2728.961,
+          "f": 230.4,
+          "p": 6.643286796561419e-191,
+          "eta2": 0.03445
+        },
+        "interaction": {
+          "ss": 72104.88,
+          "df": 2396,
+          "ms": 30.094,
+          "f": 2.54,
+          "p": 3.518639121025629e-231,
+          "eta2": 0.22755
+        },
+        "event": {
+          "ss": 142133.6,
+          "df": 12000,
+          "ms": 11.844,
+          "eta2": 0.44856
+        }
+      },
+      "generalized_luck_eta2": 0.738,
+      "generalized_strategy_eta2": 0.262
+    }
+  },
+  "theme2_quality_return": {
+    "bins": [
+      {
+        "bin": 0,
+        "label": "极阴间",
+        "n_maps": 86,
+        "q_mean": 15.153,
+        "q_min": 14.0,
+        "q_max": 15.6,
+        "strategies": {
+          "oracle": {
+            "mean": 15.153,
+            "ci95": 0.09,
+            "survival_rate": 1.0
+          },
+          "ce_adaptive": {
+            "mean": 11.449,
+            "ci95": 0.327,
+            "survival_rate": 0.9442
+          },
+          "ce_conservative": {
+            "mean": 10.312,
+            "ci95": 0.442,
+            "survival_rate": 0.8535
+          },
+          "ce_balanced": {
+            "mean": 8.856,
+            "ci95": 0.52,
+            "survival_rate": 0.7465
+          },
+          "ce_aggressive": {
+            "mean": 8.251,
+            "ci95": 0.54,
+            "survival_rate": 0.6953
+          },
+          "greedy": {
+            "mean": 9.977,
+            "ci95": 0.484,
+            "survival_rate": 0.8163
+          },
+          "fixed": {
+            "mean": 6.363,
+            "ci95": 0.496,
+            "survival_rate": 0.6279
+          }
+        }
+      },
+      {
+        "bin": 1,
+        "label": "较阴间",
+        "n_maps": 86,
+        "q_mean": 16.026,
+        "q_min": 15.6,
+        "q_max": 16.2,
+        "strategies": {
+          "oracle": {
+            "mean": 16.026,
+            "ci95": 0.075,
+            "survival_rate": 1.0
+          },
+          "ce_adaptive": {
+            "mean": 11.891,
+            "ci95": 0.355,
+            "survival_rate": 0.9419
+          },
+          "ce_conservative": {
+            "mean": 11.007,
+            "ci95": 0.421,
+            "survival_rate": 0.8884
+          },
+          "ce_balanced": {
+            "mean": 9.935,
+            "ci95": 0.476,
+            "survival_rate": 0.8209
+          },
+          "ce_aggressive": {
+            "mean": 9.788,
+            "ci95": 0.515,
+            "survival_rate": 0.7837
+          },
+          "greedy": {
+            "mean": 11.256,
+            "ci95": 0.411,
+            "survival_rate": 0.8907
+          },
+          "fixed": {
+            "mean": 6.909,
+            "ci95": 0.48,
+            "survival_rate": 0.6884
+          }
+        }
+      },
+      {
+        "bin": 2,
+        "label": "偏弱",
+        "n_maps": 86,
+        "q_mean": 16.379,
+        "q_min": 16.2,
+        "q_max": 16.6,
+        "strategies": {
+          "oracle": {
+            "mean": 16.379,
+            "ci95": 0.073,
+            "survival_rate": 1.0
+          },
+          "ce_adaptive": {
+            "mean": 12.347,
+            "ci95": 0.318,
+            "survival_rate": 0.9581
+          },
+          "ce_conservative": {
+            "mean": 11.049,
+            "ci95": 0.461,
+            "survival_rate": 0.8628
+          },
+          "ce_balanced": {
+            "mean": 10.353,
+            "ci95": 0.473,
+            "survival_rate": 0.8372
+          },
+          "ce_aggressive": {
+            "mean": 9.658,
+            "ci95": 0.512,
+            "survival_rate": 0.7837
+          },
+          "greedy": {
+            "mean": 11.772,
+            "ci95": 0.394,
+            "survival_rate": 0.914
+          },
+          "fixed": {
+            "mean": 6.912,
+            "ci95": 0.505,
+            "survival_rate": 0.6581
+          }
+        }
+      },
+      {
+        "bin": 3,
+        "label": "普通",
+        "n_maps": 86,
+        "q_mean": 16.712,
+        "q_min": 16.6,
+        "q_max": 16.8,
+        "strategies": {
+          "oracle": {
+            "mean": 16.712,
+            "ci95": 0.069,
+            "survival_rate": 1.0
+          },
+          "ce_adaptive": {
+            "mean": 12.937,
+            "ci95": 0.289,
+            "survival_rate": 0.9698
+          },
+          "ce_conservative": {
+            "mean": 11.614,
+            "ci95": 0.413,
+            "survival_rate": 0.907
+          },
+          "ce_balanced": {
+            "mean": 10.505,
+            "ci95": 0.473,
+            "survival_rate": 0.8442
+          },
+          "ce_aggressive": {
+            "mean": 10.963,
+            "ci95": 0.46,
+            "survival_rate": 0.8651
+          },
+          "greedy": {
+            "mean": 11.935,
+            "ci95": 0.433,
+            "survival_rate": 0.8953
+          },
+          "fixed": {
+            "mean": 7.709,
+            "ci95": 0.485,
+            "survival_rate": 0.7349
+          }
+        }
+      },
+      {
+        "bin": 4,
+        "label": "偏强",
+        "n_maps": 86,
+        "q_mean": 17.088,
+        "q_min": 16.8,
+        "q_max": 17.2,
+        "strategies": {
+          "oracle": {
+            "mean": 17.088,
+            "ci95": 0.073,
+            "survival_rate": 1.0
+          },
+          "ce_adaptive": {
+            "mean": 12.967,
+            "ci95": 0.269,
+            "survival_rate": 0.9791
+          },
+          "ce_conservative": {
+            "mean": 12.023,
+            "ci95": 0.38,
+            "survival_rate": 0.9279
+          },
+          "ce_balanced": {
+            "mean": 11.128,
+            "ci95": 0.421,
+            "survival_rate": 0.893
+          },
+          "ce_aggressive": {
+            "mean": 10.521,
+            "ci95": 0.468,
+            "survival_rate": 0.8419
+          },
+          "greedy": {
+            "mean": 12.398,
+            "ci95": 0.362,
+            "survival_rate": 0.9372
+          },
+          "fixed": {
+            "mean": 8.333,
+            "ci95": 0.493,
+            "survival_rate": 0.7488
+          }
+        }
+      },
+      {
+        "bin": 5,
+        "label": "较天胡",
+        "n_maps": 85,
+        "q_mean": 17.492,
+        "q_min": 17.2,
+        "q_max": 17.8,
+        "strategies": {
+          "oracle": {
+            "mean": 17.492,
+            "ci95": 0.078,
+            "survival_rate": 1.0
+          },
+          "ce_adaptive": {
+            "mean": 12.856,
+            "ci95": 0.316,
+            "survival_rate": 0.9647
+          },
+          "ce_conservative": {
+            "mean": 12.355,
+            "ci95": 0.372,
+            "survival_rate": 0.9412
+          },
+          "ce_balanced": {
+            "mean": 11.341,
+            "ci95": 0.462,
+            "survival_rate": 0.8753
+          },
+          "ce_aggressive": {
+            "mean": 11.76,
+            "ci95": 0.43,
+            "survival_rate": 0.9012
+          },
+          "greedy": {
+            "mean": 11.972,
+            "ci95": 0.424,
+            "survival_rate": 0.9059
+          },
+          "fixed": {
+            "mean": 8.416,
+            "ci95": 0.496,
+            "survival_rate": 0.7624
+          }
+        }
+      },
+      {
+        "bin": 6,
+        "label": "极天胡",
+        "n_maps": 85,
+        "q_mean": 18.282,
+        "q_min": 17.8,
+        "q_max": 19.6,
+        "strategies": {
+          "oracle": {
+            "mean": 18.282,
+            "ci95": 0.079,
+            "survival_rate": 1.0
+          },
+          "ce_adaptive": {
+            "mean": 13.847,
+            "ci95": 0.282,
+            "survival_rate": 0.9788
+          },
+          "ce_conservative": {
+            "mean": 12.381,
+            "ci95": 0.366,
+            "survival_rate": 0.9412
+          },
+          "ce_balanced": {
+            "mean": 11.205,
+            "ci95": 0.42,
+            "survival_rate": 0.8965
+          },
+          "ce_aggressive": {
+            "mean": 11.296,
+            "ci95": 0.446,
+            "survival_rate": 0.8824
+          },
+          "greedy": {
+            "mean": 13.089,
+            "ci95": 0.361,
+            "survival_rate": 0.9435
+          },
+          "fixed": {
+            "mean": 8.428,
+            "ci95": 0.494,
+            "survival_rate": 0.7553
+          }
+        }
+      }
+    ],
+    "poly_reg": {
+      "ce_adaptive": {
+        "a0": 12.6409,
+        "b1_linear": 0.7338,
+        "b2_quad": -0.0317,
+        "p_quad": 0.6671202238260014
+      },
+      "ce_conservative": {
+        "a0": 11.5972,
+        "b1_linear": 0.6921,
+        "b2_quad": -0.0694,
+        "p_quad": 0.4608031767425237
+      },
+      "ce_balanced": {
+        "a0": 10.6279,
+        "b1_linear": 0.7559,
+        "b2_quad": -0.1651,
+        "p_quad": 0.13210688472695145
+      },
+      "ce_aggressive": {
+        "a0": 10.4827,
+        "b1_linear": 1.0256,
+        "b2_quad": -0.1769,
+        "p_quad": 0.13892112647949756
+      },
+      "greedy": {
+        "a0": 11.8647,
+        "b1_linear": 0.8578,
+        "b2_quad": -0.1017,
+        "p_quad": 0.2991527726661762
+      },
+      "fixed": {
+        "a0": 7.637,
+        "b1_linear": 0.7932,
+        "b2_quad": -0.0618,
+        "p_quad": 0.6161136274712693
+      }
+    },
+    "reversals": [
+      {
+        "pair": "ce_conservative vs greedy",
+        "bin_diffs": [
+          0.33,
+          -0.25,
+          -0.72,
+          -0.32,
+          -0.38,
+          0.38,
+          -0.71
+        ]
+      },
+      {
+        "pair": "ce_aggressive vs ce_balanced",
+        "bin_diffs": [
+          -0.61,
+          -0.15,
+          -0.7,
+          0.46,
+          -0.61,
+          0.42,
+          0.09
+        ]
+      }
+    ]
+  },
+  "theme3_strategy_importance": {
+    "bins": [
+      {
+        "bin": 0,
+        "label": "极阴间",
+        "q_mean": 15.153,
+        "pool6": {
+          "eta_strat": 0.4459,
+          "eta_ci": 0.0474,
+          "sd_strat": 2.9719,
+          "sd_strat_ci": 0.3249,
+          "sd_event": 3.3059,
+          "sd_event_ci": 0.2859,
+          "range_strat": 7.5512
+        },
+        "pool5": {
+          "eta_strat": 0.3601,
+          "eta_ci": 0.0447,
+          "sd_strat": 2.5191,
+          "sd_strat_ci": 0.3528,
+          "sd_event": 3.2125
+        }
+      },
+      {
+        "bin": 1,
+        "label": "较阴间",
+        "q_mean": 16.026,
+        "pool6": {
+          "eta_strat": 0.4243,
+          "eta_ci": 0.0454,
+          "sd_strat": 2.8138,
+          "sd_strat_ci": 0.3095,
+          "sd_event": 3.3494,
+          "sd_event_ci": 0.3074,
+          "range_strat": 7.3093
+        },
+        "pool5": {
+          "eta_strat": 0.324,
+          "eta_ci": 0.0428,
+          "sd_strat": 2.2454,
+          "sd_strat_ci": 0.3057,
+          "sd_event": 3.3023
+        }
+      },
+      {
+        "bin": 2,
+        "label": "偏弱",
+        "q_mean": 16.379,
+        "pool6": {
+          "eta_strat": 0.413,
+          "eta_ci": 0.0469,
+          "sd_strat": 2.8472,
+          "sd_strat_ci": 0.3034,
+          "sd_event": 3.4521,
+          "sd_event_ci": 0.3328,
+          "range_strat": 7.4395
+        },
+        "pool5": {
+          "eta_strat": 0.3344,
+          "eta_ci": 0.0473,
+          "sd_strat": 2.2663,
+          "sd_strat_ci": 0.2719,
+          "sd_event": 3.3361
+        }
+      },
+      {
+        "bin": 3,
+        "label": "普通",
+        "q_mean": 16.712,
+        "pool6": {
+          "eta_strat": 0.4581,
+          "eta_ci": 0.0446,
+          "sd_strat": 2.6946,
+          "sd_strat_ci": 0.2798,
+          "sd_event": 3.0366,
+          "sd_event_ci": 0.3393,
+          "range_strat": 7.0233
+        },
+        "pool5": {
+          "eta_strat": 0.3715,
+          "eta_ci": 0.0445,
+          "sd_strat": 2.0664,
+          "sd_strat_ci": 0.2674,
+          "sd_event": 2.8908
+        }
+      },
+      {
+        "bin": 4,
+        "label": "偏强",
+        "q_mean": 17.088,
+        "pool6": {
+          "eta_strat": 0.4293,
+          "eta_ci": 0.0468,
+          "sd_strat": 2.6337,
+          "sd_strat_ci": 0.2892,
+          "sd_event": 3.116,
+          "sd_event_ci": 0.3084,
+          "range_strat": 6.8186
+        },
+        "pool5": {
+          "eta_strat": 0.3308,
+          "eta_ci": 0.0464,
+          "sd_strat": 2.0786,
+          "sd_strat_ci": 0.2843,
+          "sd_event": 2.9416
+        }
+      },
+      {
+        "bin": 5,
+        "label": "较天胡",
+        "q_mean": 17.492,
+        "pool6": {
+          "eta_strat": 0.4587,
+          "eta_ci": 0.0455,
+          "sd_strat": 2.6516,
+          "sd_strat_ci": 0.3052,
+          "sd_event": 2.9329,
+          "sd_event_ci": 0.3136,
+          "range_strat": 6.7694
+        },
+        "pool5": {
+          "eta_strat": 0.3678,
+          "eta_ci": 0.0489,
+          "sd_strat": 2.0618,
+          "sd_strat_ci": 0.3086,
+          "sd_event": 2.6997
+        }
+      },
+      {
+        "bin": 6,
+        "label": "极天胡",
+        "q_mean": 18.282,
+        "pool6": {
+          "eta_strat": 0.4851,
+          "eta_ci": 0.0409,
+          "sd_strat": 2.831,
+          "sd_strat_ci": 0.3218,
+          "sd_event": 2.9855,
+          "sd_event_ci": 0.3199,
+          "range_strat": 7.2635
+        },
+        "pool5": {
+          "eta_strat": 0.4034,
+          "eta_ci": 0.0452,
+          "sd_strat": 2.2468,
+          "sd_strat_ci": 0.31,
+          "sd_event": 2.7949
+        }
+      }
+    ]
+  },
+  "theme4_luck_reversal": {
+    "ce_adaptive_vs_fixed": {
+      "title": "M4 vs 固定路线 (高手 vs 萌新)",
+      "mu_diff": 5.0323,
+      "n_grid": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        15,
+        20,
+        30,
+        50,
+        80,
+        100,
+        150
+      ],
+      "independent": {
+        "rev1": 0.1567,
+        "tie1": 0.0715,
+        "sd_diff": 6.235,
+        "clt_curve": [
+          0.20979,
+          0.12684,
+          0.08105,
+          0.03555,
+          0.00535,
+          0.00089,
+          0.00015,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "boot_curve": [
+          0.1625,
+          0.09825,
+          0.074,
+          0.036,
+          0.00325,
+          0.0005,
+          0.0005,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_95_no_reversal": 5,
+        "n_one_sided_80_power": 10,
+        "n_two_sided_90_power": 17
+      },
+      "paired_crn": {
+        "rev1": 0.11,
+        "tie1": 0.093,
+        "sd_diff": 5.483,
+        "clt_curve": [
+          0.17934,
+          0.09713,
+          0.05594,
+          0.02006,
+          0.00185,
+          0.00019,
+          2e-05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "boot_curve": [
+          0.10475,
+          0.06425,
+          0.037,
+          0.01225,
+          0.00125,
+          0.00025,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "n_95_no_reversal": 4,
+        "n_one_sided_80_power": 8,
+        "n_two_sided_90_power": 13
+      }
+    },
+    "ce_adaptive_vs_greedy": {
+      "title": "M4 vs 贪心 (自适应 vs 近视)",
+      "mu_diff": 0.8423,
+      "n_grid": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        15,
+        20,
+        30,
+        50,
+        80,
+        100,
+        150
+      ],
+      "independent": {
+        "rev1": 0.4065,
+        "tie1": 0.1139,
+        "sd_diff": 5.559,
+        "clt_curve": [
+          0.43978,
+          0.41517,
+          0.39649,
+          0.36738,
+          0.31592,
+          0.27866,
+          0.24901,
+          0.2033,
+          0.142,
+          0.08768,
+          0.06487,
+          0.03175
+        ],
+        "boot_curve": [
+          0.40925,
+          0.41325,
+          0.3845,
+          0.36975,
+          0.3175,
+          0.26475,
+          0.24175,
+          0.194,
+          0.1445,
+          0.082,
+          0.0695,
+          0.03025
+        ],
+        "n_95_no_reversal": 118,
+        "n_one_sided_80_power": 270,
+        "n_two_sided_90_power": 458
+      },
+      "paired_crn": {
+        "rev1": 0.352,
+        "tie1": 0.201,
+        "sd_diff": 4.554,
+        "clt_curve": [
+          0.42662,
+          0.39681,
+          0.37433,
+          0.33957,
+          0.27929,
+          0.23686,
+          0.20405,
+          0.15549,
+          0.09544,
+          0.04901,
+          0.03217,
+          0.01174
+        ],
+        "boot_curve": [
+          0.344,
+          0.363,
+          0.361,
+          0.316,
+          0.273,
+          0.2375,
+          0.19225,
+          0.154,
+          0.0945,
+          0.0405,
+          0.031,
+          0.0105
+        ],
+        "n_95_no_reversal": 80,
+        "n_one_sided_80_power": 181,
+        "n_two_sided_90_power": 308
+      }
+    },
+    "ce_adaptive_vs_ce_conservative": {
+      "title": "M4 vs CE-稳健 (自适应 vs 静态风控)",
+      "mu_diff": 1.0793,
+      "n_grid": [
+        1,
+        2,
+        3,
+        5,
+        10,
+        15,
+        20,
+        30,
+        50,
+        80,
+        100,
+        150
+      ],
+      "independent": {
+        "rev1": 0.3828,
+        "tie1": 0.1117,
+        "sd_diff": 5.512,
+        "clt_curve": [
+          0.42237,
+          0.39091,
+          0.36724,
+          0.33074,
+          0.26787,
+          0.2241,
+          0.19058,
+          0.14173,
+          0.08307,
+          0.03993,
+          0.0251,
+          0.00823
+        ],
+        "boot_curve": [
+          0.376,
+          0.37,
+          0.34625,
+          0.32525,
+          0.25475,
+          0.22025,
+          0.1855,
+          0.1315,
+          0.07875,
+          0.03425,
+          0.01725,
+          0.00875
+        ],
+        "n_95_no_reversal": 71,
+        "n_one_sided_80_power": 162,
+        "n_two_sided_90_power": 275
+      },
+      "paired_crn": {
+        "rev1": 0.3207,
+        "tie1": 0.2113,
+        "sd_diff": 4.575,
+        "clt_curve": [
+          0.40674,
+          0.36932,
+          0.3414,
+          0.2989,
+          0.2278,
+          0.18041,
+          0.14568,
+          0.09813,
+          0.04762,
+          0.01742,
+          0.00915,
+          0.00193
+        ],
+        "boot_curve": [
+          0.3305,
+          0.3345,
+          0.33225,
+          0.27575,
+          0.21025,
+          0.169,
+          0.1325,
+          0.08875,
+          0.04475,
+          0.0145,
+          0.00825,
+          0.00075
+        ],
+        "n_95_no_reversal": 49,
+        "n_one_sided_80_power": 112,
+        "n_two_sided_90_power": 189
+      }
+    }
+  }
+}
