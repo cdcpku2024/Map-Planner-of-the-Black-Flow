@@ -1,0 +1,714 @@
+{
+  "meta": {
+    "results": "results.csv",
+    "q_source": "map_quality.csv",
+    "maps": 150,
+    "reps": 20,
+    "strategies": [
+      "oracle",
+      "ce_conservative",
+      "ce_balanced",
+      "ce_aggressive",
+      "fixed",
+      "greedy"
+    ],
+    "bins": 7,
+    "bootstrap_draws": 4000,
+    "seed": 20261208
+  },
+  "quality": {
+    "mean": 10.8598,
+    "sd": 1.0648,
+    "min": 7.55,
+    "max": 13.6,
+    "corr_with_in_sample_oracle": 0.9754,
+    "q_se_mean": 0.154,
+    "reliability": 0.9764
+  },
+  "bins": [
+    {
+      "bin": 0,
+      "label": "极阴间",
+      "n_maps": 22,
+      "q_mean": 9.266663636363635,
+      "q_min": 7.55,
+      "q_max": 9.75,
+      "strategies": {
+        "oracle": {
+          "mean": 9.293,
+          "ci95": 0.222,
+          "survival_rate": 1.0,
+          "n_games": 440
+        },
+        "ce_conservative": {
+          "mean": 6.023,
+          "ci95": 0.438,
+          "survival_rate": 1.0,
+          "n_games": 440
+        },
+        "ce_balanced": {
+          "mean": 6.541,
+          "ci95": 0.623,
+          "survival_rate": 0.9568,
+          "n_games": 440
+        },
+        "ce_aggressive": {
+          "mean": 7.184,
+          "ci95": 0.659,
+          "survival_rate": 0.9386,
+          "n_games": 440
+        },
+        "fixed": {
+          "mean": 4.445,
+          "ci95": 0.731,
+          "survival_rate": 0.8864,
+          "n_games": 440
+        },
+        "greedy": {
+          "mean": 6.175,
+          "ci95": 0.733,
+          "survival_rate": 0.9159,
+          "n_games": 440
+        }
+      }
+    },
+    {
+      "bin": 1,
+      "label": "较阴间",
+      "n_maps": 22,
+      "q_mean": 10.064390909090909,
+      "q_min": 9.75,
+      "q_max": 10.35,
+      "strategies": {
+        "oracle": {
+          "mean": 10.057,
+          "ci95": 0.115,
+          "survival_rate": 1.0,
+          "n_games": 440
+        },
+        "ce_conservative": {
+          "mean": 6.495,
+          "ci95": 0.477,
+          "survival_rate": 0.9886,
+          "n_games": 440
+        },
+        "ce_balanced": {
+          "mean": 7.634,
+          "ci95": 0.543,
+          "survival_rate": 0.9864,
+          "n_games": 440
+        },
+        "ce_aggressive": {
+          "mean": 7.311,
+          "ci95": 0.912,
+          "survival_rate": 0.8886,
+          "n_games": 440
+        },
+        "fixed": {
+          "mean": 5.152,
+          "ci95": 0.809,
+          "survival_rate": 0.9023,
+          "n_games": 440
+        },
+        "greedy": {
+          "mean": 7.159,
+          "ci95": 0.638,
+          "survival_rate": 0.9636,
+          "n_games": 440
+        }
+      }
+    },
+    {
+      "bin": 2,
+      "label": "偏弱",
+      "n_maps": 22,
+      "q_mean": 10.486354545454544,
+      "q_min": 10.35,
+      "q_max": 10.6,
+      "strategies": {
+        "oracle": {
+          "mean": 10.491,
+          "ci95": 0.15,
+          "survival_rate": 1.0,
+          "n_games": 440
+        },
+        "ce_conservative": {
+          "mean": 6.841,
+          "ci95": 0.909,
+          "survival_rate": 0.9432,
+          "n_games": 440
+        },
+        "ce_balanced": {
+          "mean": 8.02,
+          "ci95": 0.469,
+          "survival_rate": 0.9909,
+          "n_games": 440
+        },
+        "ce_aggressive": {
+          "mean": 8.605,
+          "ci95": 0.434,
+          "survival_rate": 0.9795,
+          "n_games": 440
+        },
+        "fixed": {
+          "mean": 4.72,
+          "ci95": 0.899,
+          "survival_rate": 0.8341,
+          "n_games": 440
+        },
+        "greedy": {
+          "mean": 7.057,
+          "ci95": 0.895,
+          "survival_rate": 0.9045,
+          "n_games": 440
+        }
+      }
+    },
+    {
+      "bin": 3,
+      "label": "普通",
+      "n_maps": 21,
+      "q_mean": 10.786514285714285,
+      "q_min": 10.6167,
+      "q_max": 11.0,
+      "strategies": {
+        "oracle": {
+          "mean": 10.798,
+          "ci95": 0.129,
+          "survival_rate": 1.0,
+          "n_games": 420
+        },
+        "ce_conservative": {
+          "mean": 7.017,
+          "ci95": 1.093,
+          "survival_rate": 0.931,
+          "n_games": 420
+        },
+        "ce_balanced": {
+          "mean": 7.664,
+          "ci95": 1.093,
+          "survival_rate": 0.9357,
+          "n_games": 420
+        },
+        "ce_aggressive": {
+          "mean": 8.993,
+          "ci95": 0.813,
+          "survival_rate": 0.95,
+          "n_games": 420
+        },
+        "fixed": {
+          "mean": 4.545,
+          "ci95": 1.194,
+          "survival_rate": 0.7548,
+          "n_games": 420
+        },
+        "greedy": {
+          "mean": 7.167,
+          "ci95": 0.757,
+          "survival_rate": 0.9405,
+          "n_games": 420
+        }
+      }
+    },
+    {
+      "bin": 4,
+      "label": "偏强",
+      "n_maps": 21,
+      "q_mean": 11.197619047619048,
+      "q_min": 11.0,
+      "q_max": 11.5,
+      "strategies": {
+        "oracle": {
+          "mean": 11.183,
+          "ci95": 0.142,
+          "survival_rate": 1.0,
+          "n_games": 420
+        },
+        "ce_conservative": {
+          "mean": 8.402,
+          "ci95": 0.671,
+          "survival_rate": 0.9905,
+          "n_games": 420
+        },
+        "ce_balanced": {
+          "mean": 8.793,
+          "ci95": 1.04,
+          "survival_rate": 0.95,
+          "n_games": 420
+        },
+        "ce_aggressive": {
+          "mean": 9.029,
+          "ci95": 1.059,
+          "survival_rate": 0.95,
+          "n_games": 420
+        },
+        "fixed": {
+          "mean": 4.998,
+          "ci95": 0.999,
+          "survival_rate": 0.8548,
+          "n_games": 420
+        },
+        "greedy": {
+          "mean": 7.883,
+          "ci95": 0.739,
+          "survival_rate": 0.9643,
+          "n_games": 420
+        }
+      }
+    },
+    {
+      "bin": 5,
+      "label": "较天胡",
+      "n_maps": 21,
+      "q_mean": 11.723814285714285,
+      "q_min": 11.5,
+      "q_max": 11.9667,
+      "strategies": {
+        "oracle": {
+          "mean": 11.793,
+          "ci95": 0.114,
+          "survival_rate": 1.0,
+          "n_games": 420
+        },
+        "ce_conservative": {
+          "mean": 8.126,
+          "ci95": 0.767,
+          "survival_rate": 0.9595,
+          "n_games": 420
+        },
+        "ce_balanced": {
+          "mean": 8.557,
+          "ci95": 0.936,
+          "survival_rate": 0.919,
+          "n_games": 420
+        },
+        "ce_aggressive": {
+          "mean": 9.038,
+          "ci95": 0.999,
+          "survival_rate": 0.9095,
+          "n_games": 420
+        },
+        "fixed": {
+          "mean": 4.488,
+          "ci95": 1.073,
+          "survival_rate": 0.769,
+          "n_games": 420
+        },
+        "greedy": {
+          "mean": 8.162,
+          "ci95": 0.971,
+          "survival_rate": 0.8905,
+          "n_games": 420
+        }
+      }
+    },
+    {
+      "bin": 6,
+      "label": "极天胡",
+      "n_maps": 21,
+      "q_mean": 12.624595238095239,
+      "q_min": 12.05,
+      "q_max": 13.6,
+      "strategies": {
+        "oracle": {
+          "mean": 12.619,
+          "ci95": 0.226,
+          "survival_rate": 1.0,
+          "n_games": 420
+        },
+        "ce_conservative": {
+          "mean": 8.15,
+          "ci95": 1.044,
+          "survival_rate": 0.9238,
+          "n_games": 420
+        },
+        "ce_balanced": {
+          "mean": 8.836,
+          "ci95": 1.136,
+          "survival_rate": 0.9262,
+          "n_games": 420
+        },
+        "ce_aggressive": {
+          "mean": 9.264,
+          "ci95": 1.249,
+          "survival_rate": 0.9238,
+          "n_games": 420
+        },
+        "fixed": {
+          "mean": 5.898,
+          "ci95": 1.178,
+          "survival_rate": 0.8119,
+          "n_games": 420
+        },
+        "greedy": {
+          "mean": 8.919,
+          "ci95": 1.223,
+          "survival_rate": 0.9024,
+          "n_games": 420
+        }
+      }
+    }
+  ],
+  "tiers": [
+    {
+      "tier": 0,
+      "label": "阴间图",
+      "n_maps": 39,
+      "q_mean": 9.585466666666665,
+      "q_min": 7.55,
+      "q_max": 10.15,
+      "strategies": {
+        "oracle": {
+          "mean": 9.604,
+          "ci95": 0.175,
+          "survival_rate": 1.0,
+          "n_games": 780
+        },
+        "ce_conservative": {
+          "mean": 6.264,
+          "ci95": 0.354,
+          "survival_rate": 0.9974,
+          "n_games": 780
+        },
+        "ce_balanced": {
+          "mean": 7.013,
+          "ci95": 0.472,
+          "survival_rate": 0.9718,
+          "n_games": 780
+        },
+        "ce_aggressive": {
+          "mean": 7.228,
+          "ci95": 0.599,
+          "survival_rate": 0.9218,
+          "n_games": 780
+        },
+        "fixed": {
+          "mean": 4.828,
+          "ci95": 0.56,
+          "survival_rate": 0.8974,
+          "n_games": 780
+        },
+        "greedy": {
+          "mean": 6.647,
+          "ci95": 0.5,
+          "survival_rate": 0.941,
+          "n_games": 780
+        }
+      }
+    },
+    {
+      "tier": 1,
+      "label": "普通图",
+      "n_maps": 79,
+      "q_mean": 10.884810126582279,
+      "q_min": 10.25,
+      "q_max": 11.6667,
+      "strategies": {
+        "oracle": {
+          "mean": 10.889,
+          "ci95": 0.115,
+          "survival_rate": 1.0,
+          "n_games": 1580
+        },
+        "ce_conservative": {
+          "mean": 7.418,
+          "ci95": 0.449,
+          "survival_rate": 0.9551,
+          "n_games": 1580
+        },
+        "ce_balanced": {
+          "mean": 8.225,
+          "ci95": 0.435,
+          "survival_rate": 0.9582,
+          "n_games": 1580
+        },
+        "ce_aggressive": {
+          "mean": 8.854,
+          "ci95": 0.403,
+          "survival_rate": 0.9519,
+          "n_games": 1580
+        },
+        "fixed": {
+          "mean": 4.708,
+          "ci95": 0.503,
+          "survival_rate": 0.812,
+          "n_games": 1580
+        },
+        "greedy": {
+          "mean": 7.463,
+          "ci95": 0.433,
+          "survival_rate": 0.9335,
+          "n_games": 1580
+        }
+      }
+    },
+    {
+      "tier": 2,
+      "label": "天胡图",
+      "n_maps": 32,
+      "q_mean": 12.3510375,
+      "q_min": 11.75,
+      "q_max": 13.6,
+      "strategies": {
+        "oracle": {
+          "mean": 12.375,
+          "ci95": 0.194,
+          "survival_rate": 1.0,
+          "n_games": 640
+        },
+        "ce_conservative": {
+          "mean": 8.161,
+          "ci95": 0.767,
+          "survival_rate": 0.9391,
+          "n_games": 640
+        },
+        "ce_balanced": {
+          "mean": 8.622,
+          "ci95": 0.874,
+          "survival_rate": 0.9156,
+          "n_games": 640
+        },
+        "ce_aggressive": {
+          "mean": 9.05,
+          "ci95": 0.933,
+          "survival_rate": 0.9062,
+          "n_games": 640
+        },
+        "fixed": {
+          "mean": 5.414,
+          "ci95": 0.936,
+          "survival_rate": 0.7984,
+          "n_games": 640
+        },
+        "greedy": {
+          "mean": 8.58,
+          "ci95": 0.88,
+          "survival_rate": 0.8891,
+          "n_games": 640
+        }
+      }
+    }
+  ],
+  "focus_pair": {
+    "a": "ce_conservative",
+    "b": "fixed",
+    "slope": 0.39903,
+    "slope_se": 0.17413,
+    "slope_ci_low": 0.10962,
+    "slope_ci_high": 0.76205,
+    "p_slope": 0.02334,
+    "cross_luck": -5.98113,
+    "cross_in_range": false,
+    "d_low": 1.45,
+    "d_high": 2.94868,
+    "contrast": -1.49868,
+    "contrast_ci_low": -2.56984,
+    "contrast_ci_high": -0.45391,
+    "p_contrast": 0.0045,
+    "flip": false,
+    "p_slope_holm": 0.23338,
+    "p_contrast_holm": 0.045
+  },
+  "reversals": [
+    {
+      "a": "ce_conservative",
+      "b": "fixed",
+      "slope": 0.39903,
+      "slope_se": 0.17413,
+      "slope_ci_low": 0.10962,
+      "slope_ci_high": 0.76205,
+      "p_slope": 0.02334,
+      "cross_luck": -5.98113,
+      "cross_in_range": false,
+      "d_low": 1.45,
+      "d_high": 2.94868,
+      "contrast": -1.49868,
+      "contrast_ci_low": -2.56984,
+      "contrast_ci_high": -0.45391,
+      "p_contrast": 0.0045,
+      "flip": false,
+      "p_slope_holm": 0.23338,
+      "p_contrast_holm": 0.045
+    },
+    {
+      "a": "ce_aggressive",
+      "b": "fixed",
+      "slope": 0.39255,
+      "slope_se": 0.18641,
+      "slope_ci_low": 0.06125,
+      "slope_ci_high": 0.76673,
+      "p_slope": 0.03691,
+      "cross_luck": -9.12833,
+      "cross_in_range": false,
+      "d_low": 2.4,
+      "d_high": 3.84342,
+      "contrast": -1.44342,
+      "contrast_ci_low": -2.45007,
+      "contrast_ci_high": -0.30125,
+      "p_contrast": 0.016,
+      "flip": false,
+      "p_slope_holm": 0.3058,
+      "p_contrast_holm": 0.144
+    },
+    {
+      "a": "fixed",
+      "b": "greedy",
+      "slope": -0.42261,
+      "slope_se": 0.19746,
+      "slope_ci_low": -0.81866,
+      "slope_ci_high": -0.06184,
+      "p_slope": 0.03398,
+      "cross_luck": -6.14987,
+      "cross_in_range": false,
+      "d_low": -1.82763,
+      "d_high": -3.26053,
+      "contrast": 1.43289,
+      "contrast_ci_low": 0.25263,
+      "contrast_ci_high": 2.64612,
+      "p_contrast": 0.0185,
+      "flip": false,
+      "p_slope_holm": 0.3058,
+      "p_contrast_holm": 0.148
+    },
+    {
+      "a": "ce_balanced",
+      "b": "fixed",
+      "slope": 0.35427,
+      "slope_se": 0.19214,
+      "slope_ci_low": 0.01819,
+      "slope_ci_high": 0.73725,
+      "p_slope": 0.06721,
+      "cross_luck": -8.76261,
+      "cross_in_range": false,
+      "d_low": 2.17895,
+      "d_high": 3.43553,
+      "contrast": -1.25658,
+      "contrast_ci_low": -2.43174,
+      "contrast_ci_high": -0.10388,
+      "p_contrast": 0.0375,
+      "flip": false,
+      "p_slope_holm": 0.47049,
+      "p_contrast_holm": 0.2625
+    },
+    {
+      "a": "ce_conservative",
+      "b": "ce_balanced",
+      "slope": 0.04476,
+      "slope_se": 0.10698,
+      "slope_ci_low": -0.1308,
+      "slope_ci_high": 0.21841,
+      "p_slope": 0.67625,
+      "cross_luck": 16.03274,
+      "cross_in_range": false,
+      "d_low": -0.72895,
+      "d_high": -0.48684,
+      "contrast": -0.24211,
+      "contrast_ci_low": -0.74477,
+      "contrast_ci_high": 0.3,
+      "p_contrast": 0.386,
+      "flip": false,
+      "p_slope_holm": 1.0,
+      "p_contrast_holm": 1.0
+    },
+    {
+      "a": "ce_conservative",
+      "b": "ce_aggressive",
+      "slope": 0.00648,
+      "slope_se": 0.15299,
+      "slope_ci_low": -0.22546,
+      "slope_ci_high": 0.25613,
+      "p_slope": 0.96626,
+      "cross_luck": 184.61636,
+      "cross_in_range": false,
+      "d_low": -0.95,
+      "d_high": -0.89474,
+      "contrast": -0.05526,
+      "contrast_ci_low": -0.90395,
+      "contrast_ci_high": 0.68819,
+      "p_contrast": 0.7385,
+      "flip": false,
+      "p_slope_holm": 1.0,
+      "p_contrast_holm": 1.0
+    },
+    {
+      "a": "ce_conservative",
+      "b": "greedy",
+      "slope": -0.02358,
+      "slope_se": 0.15234,
+      "slope_ci_low": -0.28471,
+      "slope_ci_high": 0.24503,
+      "p_slope": 0.87721,
+      "cross_luck": -9.00565,
+      "cross_in_range": false,
+      "d_low": -0.37763,
+      "d_high": -0.31184,
+      "contrast": -0.06579,
+      "contrast_ci_low": -0.85145,
+      "contrast_ci_high": 0.70395,
+      "p_contrast": 0.861,
+      "flip": false,
+      "p_slope_holm": 1.0,
+      "p_contrast_holm": 1.0
+    },
+    {
+      "a": "ce_balanced",
+      "b": "ce_aggressive",
+      "slope": -0.03828,
+      "slope_se": 0.12357,
+      "slope_ci_low": -0.2408,
+      "slope_ci_high": 0.16177,
+      "p_slope": 0.75716,
+      "cross_luck": -12.51285,
+      "cross_in_range": false,
+      "d_low": -0.22105,
+      "d_high": -0.40789,
+      "contrast": 0.18684,
+      "contrast_ci_low": -0.59868,
+      "contrast_ci_high": 0.87773,
+      "p_contrast": 0.7855,
+      "flip": false,
+      "p_slope_holm": 1.0,
+      "p_contrast_holm": 1.0
+    },
+    {
+      "a": "ce_balanced",
+      "b": "greedy",
+      "slope": -0.06834,
+      "slope_se": 0.14772,
+      "slope_ci_low": -0.34147,
+      "slope_ci_high": 0.20758,
+      "p_slope": 0.6443,
+      "cross_luck": 7.39436,
+      "cross_in_range": false,
+      "d_low": 0.35132,
+      "d_high": 0.175,
+      "contrast": 0.17632,
+      "contrast_ci_low": -0.6527,
+      "contrast_ci_high": 0.98424,
+      "p_contrast": 0.665,
+      "flip": false,
+      "p_slope_holm": 1.0,
+      "p_contrast_holm": 1.0
+    },
+    {
+      "a": "ce_aggressive",
+      "b": "greedy",
+      "slope": -0.03006,
+      "slope_se": 0.14969,
+      "slope_ci_low": -0.28956,
+      "slope_ci_high": 0.23796,
+      "p_slope": 0.84112,
+      "cross_luck": 32.74594,
+      "cross_in_range": false,
+      "d_low": 0.57237,
+      "d_high": 0.58289,
+      "contrast": -0.01053,
+      "contrast_ci_low": -0.82507,
+      "contrast_ci_high": 0.91974,
+      "p_contrast": 0.8755,
+      "flip": false,
+      "p_slope_holm": 1.0,
+      "p_contrast_holm": 1.0
+    }
+  ]
+}

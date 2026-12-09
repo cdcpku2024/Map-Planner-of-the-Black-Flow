@@ -1,0 +1,11 @@
+﻿strategy_a,strategy_b,slope_per_luck,slope_ci_low,slope_ci_high,p_slope,p_slope_holm,cross_luck,cross_in_range,d_low_quartile,d_high_quartile,contrast,contrast_ci_low,contrast_ci_high,p_contrast,p_contrast_holm,sign_flip
+ce_conservative,fixed,0.399,0.1096,0.762,0.02334,0.23338,-5.981,False,1.45,2.949,-1.499,-2.57,-0.454,0.0045,0.045,False
+ce_aggressive,fixed,0.3926,0.0612,0.7667,0.03691,0.3058,-9.128,False,2.4,3.843,-1.443,-2.45,-0.301,0.016,0.144,False
+fixed,greedy,-0.4226,-0.8187,-0.0618,0.03398,0.3058,-6.15,False,-1.828,-3.261,1.433,0.253,2.646,0.0185,0.148,False
+ce_balanced,fixed,0.3543,0.0182,0.7372,0.06721,0.47049,-8.763,False,2.179,3.436,-1.257,-2.432,-0.104,0.0375,0.2625,False
+ce_conservative,ce_balanced,0.0448,-0.1308,0.2184,0.67625,1.0,16.033,False,-0.729,-0.487,-0.242,-0.745,0.3,0.386,1.0,False
+ce_conservative,ce_aggressive,0.0065,-0.2255,0.2561,0.96626,1.0,184.616,False,-0.95,-0.895,-0.055,-0.904,0.688,0.7385,1.0,False
+ce_conservative,greedy,-0.0236,-0.2847,0.245,0.87721,1.0,-9.006,False,-0.378,-0.312,-0.066,-0.851,0.704,0.861,1.0,False
+ce_balanced,ce_aggressive,-0.0383,-0.2408,0.1618,0.75716,1.0,-12.513,False,-0.221,-0.408,0.187,-0.599,0.878,0.7855,1.0,False
+ce_balanced,greedy,-0.0683,-0.3415,0.2076,0.6443,1.0,7.394,False,0.351,0.175,0.176,-0.653,0.984,0.665,1.0,False
+ce_aggressive,greedy,-0.0301,-0.2896,0.238,0.84112,1.0,32.746,False,0.572,0.583,-0.011,-0.825,0.92,0.8755,1.0,False
