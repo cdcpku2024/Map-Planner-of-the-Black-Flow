@@ -1,0 +1,348 @@
+{
+  "n_maps": 10,
+  "n_event_seeds": 5,
+  "n_instances": 50,
+  "strategies": {
+    "oracle": {
+      "mean": 11.56,
+      "std": 1.128,
+      "ci95": 0.313,
+      "fail_rate": 0.0,
+      "alive_mean": 11.56,
+      "cvar95": 9.0,
+      "icr": 1.0
+    },
+    "ce_conservative": {
+      "mean": 8.12,
+      "std": 1.965,
+      "ci95": 0.545,
+      "fail_rate": 0.0,
+      "alive_mean": 8.12,
+      "cvar95": 5.0,
+      "icr": 0.4866
+    },
+    "ce_balanced": {
+      "mean": 9.36,
+      "std": 1.495,
+      "ci95": 0.414,
+      "fail_rate": 0.0,
+      "alive_mean": 9.36,
+      "cvar95": 7.0,
+      "icr": 0.6716
+    },
+    "ce_aggressive": {
+      "mean": 9.66,
+      "std": 2.237,
+      "ci95": 0.62,
+      "fail_rate": 0.02,
+      "alive_mean": 9.857,
+      "cvar95": 4.0,
+      "icr": 0.7164
+    },
+    "fixed": {
+      "mean": 4.86,
+      "std": 2.748,
+      "ci95": 0.762,
+      "fail_rate": 0.18,
+      "alive_mean": 5.927,
+      "cvar95": 0.0,
+      "icr": 0.0
+    },
+    "greedy": {
+      "mean": 8.08,
+      "std": 3.516,
+      "ci95": 0.975,
+      "fail_rate": 0.1,
+      "alive_mean": 8.978,
+      "cvar95": 0.0,
+      "icr": 0.4806
+    }
+  },
+  "tiers": {
+    "阴间图": {
+      "count": 10,
+      "oracle": {
+        "mean": 10.0,
+        "std": 0.816,
+        "ci95": 0.506,
+        "fail_rate": 0.0,
+        "alive_mean": 10.0,
+        "cvar95": 9.0
+      },
+      "ce_conservative": {
+        "mean": 6.6,
+        "std": 1.578,
+        "ci95": 0.978,
+        "fail_rate": 0.0,
+        "alive_mean": 6.6,
+        "cvar95": 5.0
+      },
+      "ce_balanced": {
+        "mean": 8.4,
+        "std": 1.35,
+        "ci95": 0.837,
+        "fail_rate": 0.0,
+        "alive_mean": 8.4,
+        "cvar95": 7.0
+      },
+      "ce_aggressive": {
+        "mean": 8.4,
+        "std": 1.35,
+        "ci95": 0.837,
+        "fail_rate": 0.0,
+        "alive_mean": 8.4,
+        "cvar95": 7.0
+      },
+      "fixed": {
+        "mean": 3.1,
+        "std": 3.281,
+        "ci95": 2.034,
+        "fail_rate": 0.5,
+        "alive_mean": 6.2,
+        "cvar95": 0.0
+      },
+      "greedy": {
+        "mean": 4.2,
+        "std": 3.706,
+        "ci95": 2.297,
+        "fail_rate": 0.4,
+        "alive_mean": 7.0,
+        "cvar95": 0.0
+      }
+    },
+    "普通图": {
+      "count": 30,
+      "oracle": {
+        "mean": 11.733,
+        "std": 0.691,
+        "ci95": 0.247,
+        "fail_rate": 0.0,
+        "alive_mean": 11.733,
+        "cvar95": 11.0
+      },
+      "ce_conservative": {
+        "mean": 8.7,
+        "std": 1.841,
+        "ci95": 0.659,
+        "fail_rate": 0.0,
+        "alive_mean": 8.7,
+        "cvar95": 5.0
+      },
+      "ce_balanced": {
+        "mean": 9.933,
+        "std": 1.337,
+        "ci95": 0.479,
+        "fail_rate": 0.0,
+        "alive_mean": 9.933,
+        "cvar95": 7.0
+      },
+      "ce_aggressive": {
+        "mean": 10.533,
+        "std": 1.279,
+        "ci95": 0.458,
+        "fail_rate": 0.0,
+        "alive_mean": 10.533,
+        "cvar95": 8.0
+      },
+      "fixed": {
+        "mean": 4.933,
+        "std": 2.033,
+        "ci95": 0.728,
+        "fail_rate": 0.1,
+        "alive_mean": 5.481,
+        "cvar95": 0.0
+      },
+      "greedy": {
+        "mean": 9.167,
+        "std": 2.119,
+        "ci95": 0.758,
+        "fail_rate": 0.0,
+        "alive_mean": 9.167,
+        "cvar95": 6.0
+      }
+    },
+    "天胡图": {
+      "count": 10,
+      "oracle": {
+        "mean": 12.6,
+        "std": 0.843,
+        "ci95": 0.523,
+        "fail_rate": 0.0,
+        "alive_mean": 12.6,
+        "cvar95": 11.0
+      },
+      "ce_conservative": {
+        "mean": 7.9,
+        "std": 1.969,
+        "ci95": 1.221,
+        "fail_rate": 0.0,
+        "alive_mean": 7.9,
+        "cvar95": 6.0
+      },
+      "ce_balanced": {
+        "mean": 8.6,
+        "std": 1.35,
+        "ci95": 0.837,
+        "fail_rate": 0.0,
+        "alive_mean": 8.6,
+        "cvar95": 7.0
+      },
+      "ce_aggressive": {
+        "mean": 8.3,
+        "std": 3.713,
+        "ci95": 2.302,
+        "fail_rate": 0.1,
+        "alive_mean": 9.222,
+        "cvar95": 0.0
+      },
+      "fixed": {
+        "mean": 6.4,
+        "std": 3.307,
+        "ci95": 2.049,
+        "fail_rate": 0.1,
+        "alive_mean": 7.111,
+        "cvar95": 0.0
+      },
+      "greedy": {
+        "mean": 8.7,
+        "std": 4.244,
+        "ci95": 2.63,
+        "fail_rate": 0.1,
+        "alive_mean": 9.667,
+        "cvar95": 0.0
+      }
+    }
+  },
+  "paired_t_tests_vs_fixed": {
+    "oracle": {
+      "mean_diff": 6.7,
+      "t_stat": 19.26,
+      "p_value": 1.668943655863651e-24
+    },
+    "ce_conservative": {
+      "mean_diff": 3.26,
+      "t_stat": 7.527,
+      "p_value": 1.0182194326806752e-09
+    },
+    "ce_balanced": {
+      "mean_diff": 4.5,
+      "t_stat": 10.661,
+      "p_value": 2.303042262498875e-14
+    },
+    "ce_aggressive": {
+      "mean_diff": 4.8,
+      "t_stat": 11.791,
+      "p_value": 6.430073729105109e-16
+    },
+    "greedy": {
+      "mean_diff": 3.22,
+      "t_stat": 6.239,
+      "p_value": 1.0006862490042458e-07
+    }
+  },
+  "map_quality": {
+    "mean": 11.64,
+    "std": 0.898,
+    "min": 10.2,
+    "max": 13.4,
+    "measurement": {
+      "top_k": 3,
+      "q_mean": 11.64,
+      "q1_mean": 11.64,
+      "q_minus_q1_mean": 0.0,
+      "q_equals_q1_maps": 10,
+      "q_se_mean": 0.2541,
+      "q_se_max": 0.4899,
+      "n_q_seeds": 5
+    }
+  },
+  "event_luck": {
+    "mean": -0.08,
+    "std": 0.683,
+    "min": -1.4,
+    "max": 1.2
+  },
+  "design": {
+    "n_maps": 10,
+    "n_events": 5,
+    "n_q_seeds": 5,
+    "top_k": 3,
+    "n_strategies": 5,
+    "strategies": [
+      "ce_conservative",
+      "ce_balanced",
+      "ce_aggressive",
+      "fixed",
+      "greedy"
+    ],
+    "policy_runs": 250,
+    "oracle_eval_solves": 50,
+    "oracle_q_solves": 50,
+    "map_seed_offset": 1000,
+    "workers": 8,
+    "elapsed_sec": 269.2,
+    "q_independent_of_eval_seeds": true,
+    "event_luck_basis": "best-route Oracle mean Q1, independent of top-k Q",
+    "tier_rule": "threshold grouping at q25/q75 of map-level Q; Q ties can make groups unequal",
+    "tier_map_counts": {
+      "阴间图": 2,
+      "普通图": 6,
+      "天胡图": 2
+    }
+  },
+  "variance_components": {
+    "method": "balanced two-way random-effects ANOVA; raw estimates",
+    "n_maps": 10,
+    "n_events": 5,
+    "n_strategies": 5,
+    "sigma2_map": 1.836,
+    "sigma2_strategy": 3.3575,
+    "sigma2_interaction": 2.1221,
+    "sigma2_within": 2.568,
+    "variance_observed": 9.0118,
+    "component_sum": 9.8836,
+    "contribution": {
+      "map": 0.1858,
+      "strategy": 0.3397,
+      "interaction": 0.2147,
+      "within": 0.2598
+    }
+  },
+  "regression_on_map_quality": {
+    "ce_conservative": {
+      "intercept": 3.7727,
+      "slope": 0.3735,
+      "r": 0.2025,
+      "r2": 0.041,
+      "p_value": 0.5748215386748081
+    },
+    "ce_balanced": {
+      "intercept": 8.7474,
+      "slope": 0.0526,
+      "r": 0.0409,
+      "r2": 0.0017,
+      "p_value": 0.9107330970336828
+    },
+    "ce_aggressive": {
+      "intercept": 6.1609,
+      "slope": 0.3006,
+      "r": 0.1438,
+      "r2": 0.0207,
+      "p_value": 0.691962465696646
+    },
+    "fixed": {
+      "intercept": -12.3055,
+      "slope": 1.4747,
+      "r": 0.6004,
+      "r2": 0.3605,
+      "p_value": 0.06645963360989363
+    },
+    "greedy": {
+      "intercept": -14.0808,
+      "slope": 1.9038,
+      "r": 0.6023,
+      "r2": 0.3628,
+      "p_value": 0.06538162005435184
+    }
+  }
+}
