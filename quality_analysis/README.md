@@ -1,6 +1,6 @@
 # 地图质量 Q(M)、条件期望与排序反转（quality_analysis）
 
-本目录对应报告 §3.1：以 `sim_v2_one_layer/map_quality.csv` 的 `Q_mean`（top-3 口径）为公共横轴，估计五个策略的条件期望曲线 \(f_s(x)=E[R_s\mid Q(M)=x]\)，并检验策略排序是否随地图质量反转。
+本目录对应报告 §3.1：以 `sim_v2_one_layer/map_quality.csv` 的 `Q_mean`（top-3 口径）为公共横轴，估计五个策略的条件期望曲线 \(f_j(x)=E[R_{m,j,\cdot}\mid Q(M)=x]\)，并检验策略排序是否随地图质量反转。
 
 Q(M) 直接读取仿真方已给出的 20 个独立 Q 种子结果，不重复计算 Oracle；收益来自 `results.csv` 的 20 个评估事件种子，两者不重叠。
 
@@ -19,6 +19,11 @@ Q(M) 直接读取仿真方已给出的 20 个独立 Q 种子结果，不重复�
 | `table_tiers.md` | 表 3-1 三档条件均值（正文表） |
 | `quality_summary.json` | 上述结果的完整数值 |
 | `quality_curves.png` | 图 3-1 两联图：(a) 条件均值曲线；(b) 排序反转检验 |
+| `conditional_variance_bins.csv` | §3.2 接口：同一套 7 档分箱下 \(V_S\)、\(V_U\)、\(\eta_S\) 的档内均值与 95% \(t\) 区间（源：`sim_v2_one_layer/per_map_metrics.csv`） |
+| `quality_curves3_preview.png` | 图 3-1 三联预览：(a)(b) 为 §3.1 面板，(c) 为 §3.2 接口预览（最终版由 §3.2 替换） |
+| `plot_section3.py` | 生成 `conditional_variance_bins.csv` 与三联预览，分箱与 `quality_analysis.py` 完全一致 |
+| `audit_section_3_1.py` | §3.1 正文数字断言（b_work 布局 96 项；仓库布局 93 项，Q1 稳健性检查依赖本地运行目录） |
+| `number_audit.md` | 上述审计的输出：96/96 通过 |
 
 ## 复现
 
@@ -47,6 +52,20 @@ python quality_analysis/quality_analysis.py \
 ```
 
 把 `quality_analysis_pool4/reversal_tests.csv` 改名或直接对照 `reversal_tests_pool4.csv`。
+
+§3 合并用的接口文件（在仓库根目录）：
+
+```bash
+python quality_analysis/plot_section3.py \
+  --quality-dir quality_analysis --metrics sim_v2_one_layer/per_map_metrics.csv \
+  --out-dir quality_analysis
+```
+
+```bash
+python quality_analysis/audit_section_3_1.py
+```
+
+§3.1 正文的逐项数字核对见 `number_audit.md`；仓库布局下会自动跳过 3 项依赖本地 Q1 运行的检查。
 
 ## 主要结果
 
