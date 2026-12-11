@@ -14,8 +14,9 @@ Q(M) 直接读取仿真方已给出的 20 个独立 Q 种子结果，不重复�
 | `conditional_means.csv` | Q 等频 7 档下各策略条件均值与 95% 区间 |
 | `conditional_means_tiers.csv` | 阴间/普通/天胡三档汇总 |
 | `reversal_tests.csv` | 10 对策略的反转检验（斜率、OLS t、cluster bootstrap、Holm） |
-| `table_quality.md` | 表 3-1（Q 分布与测量精度） |
-| `table_tiers.md` | 三档条件均值表 |
+| `reversal_tests_pool4.csv` | 去掉固定路线后的 6 对敏感性检验（§3.1 第四条局限） |
+| `table_quality.md` | Q 分布与测量精度（支撑表，正文未引用） |
+| `table_tiers.md` | 表 3-1 三档条件均值（正文表） |
 | `quality_summary.json` | 上述结果的完整数值 |
 | `quality_curves.png` | 图 3-1 两联图：(a) 条件均值曲线；(b) 排序反转检验 |
 
@@ -34,6 +35,19 @@ python quality_analysis/quality_analysis.py \
 
 脚本只依赖 numpy/scipy/matplotlib，读取仿真输出，不调用模拟器。
 
+4 策略池敏感性检验（去掉固定路线，输出 6 对比较）：
+
+```bash
+python quality_analysis/quality_analysis.py \
+  --results sim_v2_one_layer/results.csv \
+  --q-file sim_v2_one_layer/map_quality.csv \
+  --rep-col event_seed \
+  --strategy-cols oracle,ce_conservative,ce_balanced,ce_aggressive,greedy \
+  --out-dir quality_analysis_pool4 --bins 7 --bootstrap 4000 --seed 20261208
+```
+
+把 `quality_analysis_pool4/reversal_tests.csv` 改名或直接对照 `reversal_tests_pool4.csv`。
+
 ## 主要结果
 
 - Q(M) 均值 10.86，标准差 1.06，范围 7.55–13.60；q_se 均值 0.154，可靠性 \(1-\overline{q_{se}^2}/\mathrm{Var}(Q)=0.976\)。
@@ -41,6 +55,7 @@ python quality_analysis/quality_analysis.py \
 - CE-激进在 7 档中的 6 档居首（第 2 档 CE-均衡 7.63 略高于 7.31）；固定路线 7 档全部垫底。
 - 固定路线对 Q 的回归斜率 0.29，明显低于 CE 系（0.64–0.68）与贪心（0.71），即固定路线利用地图质量的能力最弱。
 - 10 对策略的反转检验中，未校正 p<0.05 的 3 对全部涉及固定路线；Holm 校正后最小 p=0.233，没有确认任何排序反转。
+- 去掉固定路线、只看 4 个自适应策略的 6 对比较：斜率全部在 ±0.07 内（原始 p≥0.64，Holm 全部为 1），无一符号翻转，即上述方向性证据完全来自固定路线这一极端策略。
 
 ## 口径与局限
 
