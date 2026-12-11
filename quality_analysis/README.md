@@ -22,8 +22,13 @@ Q(M) 直接读取仿真方已给出的 20 个独立 Q 种子结果，不重复�
 | `conditional_variance_bins.csv` | §3.2 接口：同一套 7 档分箱下 \(V_S\)、\(V_U\)、\(\eta_S\) 的档内均值与 95% \(t\) 区间（源：`sim_v2_one_layer/per_map_metrics.csv`） |
 | `quality_curves3_preview.png` | 图 3-1 三联预览：(a)(b) 为 §3.1 面板，(c) 为 §3.2 接口预览（最终版由 §3.2 替换） |
 | `plot_section3.py` | 生成 `conditional_variance_bins.csv` 与三联预览，分箱与 `quality_analysis.py` 完全一致 |
-| `audit_section_3_1.py` | §3.1 正文数字断言（b_work 布局 96 项；仓库布局 93 项，Q1 稳健性检查依赖本地运行目录） |
-| `number_audit.md` | 上述审计的输出：96/96 通过 |
+| `audit_section_3_1.py` | §3.1 正文数字断言（b_work 布局 109 项；仓库布局 106 项，Q1 稳健性检查依赖本地运行目录） |
+| `number_audit.md` | 上述审计的输出：109/109 通过 |
+| `q_stability.py` | Q 测量噪声下的 7 档稳定性（正态近似，读 `map_quality.csv`，秒级） |
+| `q_stability.json` | 上述正态近似的结果 |
+| `q_stability_raw.py` | 逐种子非参数版：重跑 150 图 × 20 个 Q 种子的 top-3 求解（约 30 min，20 进程），再做整图重抽样；输出 `q_seed_samples.csv` 与 `q_stability_raw.json` |
+| `q_seed_samples.csv` | 150 × 20 的逐种子 Q3 值（事件种子 20–39） |
+| `q_stability_raw.json` | 非参数重抽样结果，并与 `q_stability.json` 逐项对照 |
 
 ## 复现
 
@@ -67,9 +72,24 @@ python quality_analysis/audit_section_3_1.py
 
 §3.1 正文的逐项数字核对见 `number_audit.md`；仓库布局下会自动跳过 3 项依赖本地 Q1 运行的检查。
 
+Q 的分档稳定性（§3.1 测量精度段）：
+
+```bash
+python quality_analysis/q_stability.py
+```
+
+上式用 `Q_mean ± Q_se` 的正态近似。复核版重跑逐种子 Oracle（约 30 min，20 进程）后按经验分布重抽：
+
+```bash
+python quality_analysis/q_stability_raw.py
+```
+
+脚本在 `repo_latest/sim_v2_one_layer` 或仓库根的 `sim_v2_one_layer` 下自动定位 `map_quality.csv`。
+
 ## 主要结果
 
 - Q(M) 均值 10.86，标准差 1.06，范围 7.55–13.60；q_se 均值 0.154，可靠性 \(1-\overline{q_{se}^2}/\mathrm{Var}(Q)=0.976\)。
+- Q 的测量误差不影响 7 档划分的解读：以 Q_mean ± Q_se 正态近似重抽 4000 次，77.1% 的地图保持原档，极阴间与极天胡保持率 89.8%（95% 区间 81.8–95.5%）与 94.2%（85.7–100%），跨两档以上仅 0.5%，随机重排基线同档率 14.3%；逐种子经验分布重抽复核一致（77.9%、89.9%、94.7%）。
 - 五策略条件均值都随 Q 上升；极阴间到极天胡，CE-激进 7.18→9.26，CE-均衡 6.54→8.84，CE-稳健 6.02→8.15，贪心 6.17→8.92，固定 4.45→5.90。
 - CE-激进在 7 档中的 6 档居首（第 2 档 CE-均衡 7.63 略高于 7.31）；固定路线 7 档全部垫底。
 - 固定路线对 Q 的回归斜率 0.29，明显低于 CE 系（0.64–0.68）与贪心（0.71），即固定路线利用地图质量的能力最弱。

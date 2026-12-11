@@ -62,6 +62,43 @@ def main():
     check("Q3 与 Q1 完全相同的图数", int((q3 == q1).sum()), 83, 0, "map_quality.csv")
     check("Q3−Q1 平均差", float((q3 - q1).mean()), -0.0336, 5e-4, "map_quality.csv")
 
+    qs_path = next((p for p in (os.path.join(OUT, "q_stability.json"),
+                                os.path.join(HERE, "q_stability.json"))
+                    if os.path.exists(p)), None)
+    if qs_path:
+        qs = json.load(io.open(qs_path, encoding="utf-8"))
+        check("Q 稳定性整体同档率", qs["overall_same_bin"], 0.7714, 5e-4, "q_stability.json")
+        check("Q 稳定性极阴间保持率", qs["stay_low_bin"], 0.898, 5e-4, "q_stability.json")
+        check("Q 稳定性极阴间区间下界", qs["stay_low_ci95"][0], 0.8182, 5e-4,
+              "q_stability.json")
+        check("Q 稳定性极阴间区间上界", qs["stay_low_ci95"][1], 0.9545, 5e-4,
+              "q_stability.json")
+        check("Q 稳定性极天胡保持率", qs["stay_high_bin"], 0.9422, 5e-4, "q_stability.json")
+        check("Q 稳定性极天胡区间下界", qs["stay_high_ci95"][0], 0.8571, 5e-4,
+              "q_stability.json")
+        check("Q 稳定性极天胡区间上界", qs["stay_high_ci95"][1], 1.0, 0, "q_stability.json")
+        check("Q 稳定性平均档位漂移", qs["mean_abs_bin_shift"], 0.2339, 5e-4,
+              "q_stability.json")
+        check("Q 稳定性跨两档比例", qs["share_shift_ge2"], 0.0052, 5e-4, "q_stability.json")
+        check("Q 稳定性随机基线", qs["random_baseline_same_bin"], 0.1429, 5e-4,
+              "q_stability.json")
+    else:
+        NOTES.append("未找到 q_stability.json，跳过 10 项 Q 分档稳定性检查")
+
+    qsr_path = next((p for p in (os.path.join(OUT, "q_stability_raw.json"),
+                                 os.path.join(HERE, "q_stability_raw.json"))
+                     if os.path.exists(p)), None)
+    if qsr_path:
+        qsr = json.load(io.open(qsr_path, encoding="utf-8"))
+        check("Q 稳定性非参数同档率", qsr["overall_same_bin"], 0.7791, 5e-4,
+              "q_stability_raw.json")
+        check("Q 稳定性非参数极阴间", qsr["stay_low_bin"], 0.8988, 5e-4,
+              "q_stability_raw.json")
+        check("Q 稳定性非参数极天胡", qsr["stay_high_bin"], 0.9466, 5e-4,
+              "q_stability_raw.json")
+    else:
+        NOTES.append("未找到 q_stability_raw.json，跳过 3 项非参数复核检查")
+
     cm = read_csv(os.path.join(OUT, "conditional_means.csv"))
     bins = sorted({int(r["n_maps"]) for r in cm})
     check("每档地图数下限", min(bins), 21, 0, "conditional_means.csv")

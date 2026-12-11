@@ -1,6 +1,6 @@
 # §3.1 数字审计
 
-正文：`section_3_1.md`；复算时间：2026-12-11；检查项 96，通过 96。
+正文：`section_3_1.md`；复算时间：2026-12-11；检查项 109，通过 109。
 
 | 检查项 | 正文值 | 复算值 | 来源 | 结果 |
 |---|---:|---:|---|---|
@@ -14,6 +14,19 @@
 | 与样本内 Oracle 相关 | 0.9754 | 0.9754 | `quality_summary.json` | PASS |
 | Q3 与 Q1 完全相同的图数 | 83 | 83 | `map_quality.csv` | PASS |
 | Q3−Q1 平均差 | -0.0336 | -0.0336 | `map_quality.csv` | PASS |
+| Q 稳定性整体同档率 | 0.7714 | 0.7714 | `q_stability.json` | PASS |
+| Q 稳定性极阴间保持率 | 0.898 | 0.898 | `q_stability.json` | PASS |
+| Q 稳定性极阴间区间下界 | 0.8182 | 0.8182 | `q_stability.json` | PASS |
+| Q 稳定性极阴间区间上界 | 0.9545 | 0.9545 | `q_stability.json` | PASS |
+| Q 稳定性极天胡保持率 | 0.9422 | 0.9422 | `q_stability.json` | PASS |
+| Q 稳定性极天胡区间下界 | 0.8571 | 0.8571 | `q_stability.json` | PASS |
+| Q 稳定性极天胡区间上界 | 1 | 1 | `q_stability.json` | PASS |
+| Q 稳定性平均档位漂移 | 0.2339 | 0.2339 | `q_stability.json` | PASS |
+| Q 稳定性跨两档比例 | 0.0052 | 0.0052 | `q_stability.json` | PASS |
+| Q 稳定性随机基线 | 0.1429 | 0.1429 | `q_stability.json` | PASS |
+| Q 稳定性非参数同档率 | 0.7791 | 0.7791 | `q_stability_raw.json` | PASS |
+| Q 稳定性非参数极阴间 | 0.8988 | 0.8988 | `q_stability_raw.json` | PASS |
+| Q 稳定性非参数极天胡 | 0.9466 | 0.9466 | `q_stability_raw.json` | PASS |
 | 每档地图数下限 | 21 | 21 | `conditional_means.csv` | PASS |
 | 每档地图数上限 | 22 | 22 | `conditional_means.csv` | PASS |
 | 每策略每档局数下限 | 420 | 420 | `conditional_means.csv` | PASS |

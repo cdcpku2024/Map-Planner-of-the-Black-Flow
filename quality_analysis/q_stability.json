@@ -1,0 +1,58 @@
+{
+  "method": "Q* = Q_mean + Q_se * N(0,1), independent per map (normal approximation)",
+  "seed": 20261208,
+  "n_draws": 4000,
+  "n_maps": 150,
+  "q_se_mean": 0.154,
+  "q_se_max": 0.2927,
+  "bin_sizes": [
+    22,
+    22,
+    22,
+    21,
+    21,
+    21,
+    21
+  ],
+  "bin_boundaries_q": [
+    9.75,
+    10.35,
+    10.6167,
+    11.0,
+    11.5,
+    12.05
+  ],
+  "overall_same_bin": 0.7714,
+  "per_bin_stay": [
+    0.898,
+    0.7417,
+    0.6486,
+    0.612,
+    0.7249,
+    0.8335,
+    0.9422
+  ],
+  "stay_low_bin": 0.898,
+  "stay_low_ci95": [
+    0.8182,
+    0.9545
+  ],
+  "stay_high_bin": 0.9422,
+  "stay_high_ci95": [
+    0.8571,
+    1.0
+  ],
+  "jaccard_low": 0.8176,
+  "jaccard_low_ci95": [
+    0.6923,
+    0.913
+  ],
+  "jaccard_high": 0.8927,
+  "jaccard_high_ci95": [
+    0.75,
+    1.0
+  ],
+  "mean_abs_bin_shift": 0.2339,
+  "share_shift_ge2": 0.0052,
+  "random_baseline_same_bin": 0.1429
+}

@@ -1,0 +1,108 @@
+{
+  "method": "nonparametric: resample 20 of the 20 per-seed Q3 values with replacement per map, 4000 draws",
+  "seed": 20261208,
+  "n_draws": 4000,
+  "n_maps": 150,
+  "q_se_mean": 0.154,
+  "q_se_max": 0.2927,
+  "bin_sizes": [
+    22,
+    22,
+    22,
+    21,
+    21,
+    21,
+    21
+  ],
+  "bin_boundaries_q": [
+    9.75,
+    10.35,
+    10.6167,
+    11.0,
+    11.5,
+    12.05
+  ],
+  "overall_same_bin": 0.7791,
+  "per_bin_stay": [
+    0.8988,
+    0.744,
+    0.6571,
+    0.6286,
+    0.7381,
+    0.8422,
+    0.9466
+  ],
+  "stay_low_bin": 0.8988,
+  "stay_low_ci95": [
+    0.8182,
+    0.9545
+  ],
+  "stay_high_bin": 0.9466,
+  "stay_high_ci95": [
+    0.8571,
+    1.0
+  ],
+  "jaccard_low": 0.8188,
+  "jaccard_low_ci95": [
+    0.6923,
+    0.913
+  ],
+  "jaccard_high": 0.9005,
+  "jaccard_high_ci95": [
+    0.75,
+    1.0
+  ],
+  "mean_abs_bin_shift": 0.2259,
+  "share_shift_ge2": 0.005,
+  "random_baseline_same_bin": 0.1429,
+  "compare_parametric": {
+    "overall_same_bin": {
+      "normal": 0.7714,
+      "nonparametric": 0.7791
+    },
+    "per_bin_stay": {
+      "normal": [
+        0.898,
+        0.7417,
+        0.6486,
+        0.612,
+        0.7249,
+        0.8335,
+        0.9422
+      ],
+      "nonparametric": [
+        0.8988,
+        0.744,
+        0.6571,
+        0.6286,
+        0.7381,
+        0.8422,
+        0.9466
+      ]
+    },
+    "stay_low_bin": {
+      "normal": 0.898,
+      "nonparametric": 0.8988
+    },
+    "stay_high_bin": {
+      "normal": 0.9422,
+      "nonparametric": 0.9466
+    },
+    "jaccard_low": {
+      "normal": 0.8176,
+      "nonparametric": 0.8188
+    },
+    "jaccard_high": {
+      "normal": 0.8927,
+      "nonparametric": 0.9005
+    },
+    "mean_abs_bin_shift": {
+      "normal": 0.2339,
+      "nonparametric": 0.2259
+    },
+    "share_shift_ge2": {
+      "normal": 0.0052,
+      "nonparametric": 0.005
+    }
+  }
+}
