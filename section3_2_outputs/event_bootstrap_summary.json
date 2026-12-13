@@ -1,0 +1,73 @@
+{
+  "method": "within-map event bootstrap: resample each map's T event seeds with replacement; all strategies share the same resampled events",
+  "scope": "finite-T uncertainty only; Q and map sample held fixed",
+  "draws": 4000,
+  "seed": 20261208,
+  "n_bins": 7,
+  "pools": {
+    "5pool": {
+      "label": "5 策略池（含固定路线）",
+      "n_maps": 150,
+      "T": 20,
+      "K": 5,
+      "eta_hat_mean": 0.5274,
+      "eta_event_sd_mean": 0.0619,
+      "eta_event_sd_median": 0.0565,
+      "eta_event_sd_max": 0.2286,
+      "mean_prob_eta_negative": 0.0041,
+      "maps_prob_negative_gt_0.5": 1,
+      "maps_eta_undefined_any": 1,
+      "quadratic": {
+        "b2_full": -0.0335,
+        "b2_event_mean": -0.0323,
+        "b2_event_sd": 0.0044,
+        "b2_event_ci95": [
+          -0.0405,
+          -0.0233
+        ],
+        "prob_b2_negative": 1.0,
+        "turn_event_ci95": [
+          10.184,
+          10.7378
+        ],
+        "turn_in_range_share": 1.0
+      },
+      "shape": {
+        "peak_bin": 4,
+        "prob_peak_above_last_bin": 1.0
+      }
+    },
+    "4pool": {
+      "label": "4 策略池（仅自适应策略）",
+      "n_maps": 150,
+      "T": 20,
+      "K": 4,
+      "eta_hat_mean": 0.3366,
+      "eta_event_sd_mean": 0.0697,
+      "eta_event_sd_median": 0.0621,
+      "eta_event_sd_max": 0.2012,
+      "mean_prob_eta_negative": 0.0361,
+      "maps_prob_negative_gt_0.5": 5,
+      "maps_eta_undefined_any": 1,
+      "quadratic": {
+        "b2_full": -0.0315,
+        "b2_event_mean": -0.03,
+        "b2_event_sd": 0.0044,
+        "b2_event_ci95": [
+          -0.038,
+          -0.0213
+        ],
+        "prob_b2_negative": 1.0,
+        "turn_event_ci95": [
+          10.087,
+          10.6778
+        ],
+        "turn_in_range_share": 1.0
+      },
+      "shape": {
+        "peak_bin": 3,
+        "prob_peak_above_last_bin": 1.0
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "q_source": "quality_analysis/q_table.csv (independent Oracle samples)",
+  "n_bins": 7,
+  "bootstrap_draws": 4000,
+  "seed": 20261208,
+  "pools": {
+    "5pool": {
+      "label": "5 策略池（含固定路线）",
+      "n_maps": 150,
+      "q_mean": 10.8598,
+      "q_sd": 1.0648,
+      "q_min": 7.55,
+      "q_max": 13.6,
+      "eta_mean": 0.5274,
+      "eta_sd": 0.2909,
+      "eta_min": -0.0166,
+      "eta_max": 1.0,
+      "negative_eta_maps": 1,
+      "q_reliability": 0.9764,
+      "n_bins": 7,
+      "bootstrap_draws": 4000,
+      "models": {
+        "constant": {
+          "pool": "5pool",
+          "model": "constant",
+          "n_params": 1,
+          "r2": 0.0,
+          "adj_r2": 0.0,
+          "resid_sd": 0.2909,
+          "rmse": 0.29,
+          "aic": -369.412,
+          "bic": -366.401,
+          "loocv_rmse": 0.2919,
+          "bandwidth": ""
+        },
+        "linear": {
+          "pool": "5pool",
+          "model": "linear",
+          "n_params": 2,
+          "r2": 0.0074,
+          "adj_r2": 0.0007,
+          "resid_sd": 0.2908,
+          "rmse": 0.2889,
+          "aic": -368.528,
+          "bic": -362.507,
+          "loocv_rmse": 0.2929,
+          "bandwidth": ""
+        },
+        "quadratic": {
+          "pool": "5pool",
+          "model": "quadratic",
+          "n_params": 3,
+          "r2": 0.0446,
+          "adj_r2": 0.0316,
+          "resid_sd": 0.2863,
+          "rmse": 0.2834,
+          "aic": -372.263,
+          "bic": -363.231,
+          "loocv_rmse": 0.2899,
+          "bandwidth": ""
+        },
+        "local_linear": {
+          "pool": "5pool",
+          "model": "local_linear",
+          "n_params": "",
+          "r2": "",
+          "adj_r2": "",
+          "resid_sd": "",
+          "rmse": "",
+          "aic": "",
+          "bic": "",
+          "loocv_rmse": 0.2872,
+          "bandwidth": 0.7
+        }
+      },
+      "quadratic_turning_point": {
+        "estimate": 10.5811,
+        "boot_ci95": [
+          9.6519,
+          11.3647
+        ],
+        "turn_in_range_share": 0.996,
+        "share_concave_bootstrap": 0.9948
+      },
+      "hypotheses": {
+        "A_monotone_decreasing": {
+          "supported": false,
+          "p_linear": 0.2947,
+          "slope_ci95": [
+            -0.0676,
+            0.0212
+          ]
+        },
+        "B_monotone_increasing": {
+          "supported": false,
+          "p_linear": 0.2947,
+          "slope_ci95": [
+            -0.0676,
+            0.0212
+          ]
+        },
+        "C_inverted_u": {
+          "supported": false,
+          "supported_unadjusted": true,
+          "strength": "weak",
+          "quadratic_b2_ci95": [
+            -0.0729,
+            -0.0093
+          ],
+          "quadratic_F_p": 0.018,
+          "holm_adjusted_p": 0.0539,
+          "turning_point_ci95": [
+            9.6519,
+            11.3647
+          ],
+          "turn_in_range_share": 0.996,
+          "loocv_rmse": {
+            "linear": 0.2929,
+            "quadratic": 0.2899,
+            "local_linear": 0.2872
+          }
+        }
+      }
+    },
+    "4pool": {
+      "label": "4 策略池（仅自适应策略）",
+      "n_maps": 150,
+      "q_mean": 10.8598,
+      "q_sd": 1.0648,
+      "q_min": 7.55,
+      "q_max": 13.6,
+      "eta_mean": 0.3366,
+      "eta_sd": 0.2768,
+      "eta_min": -0.0259,
+      "eta_max": 1.0,
+      "negative_eta_maps": 6,
+      "q_reliability": 0.9764,
+      "n_bins": 7,
+      "bootstrap_draws": 4000,
+      "models": {
+        "constant": {
+          "pool": "4pool",
+          "model": "constant",
+          "n_params": 1,
+          "r2": 0.0,
+          "adj_r2": 0.0,
+          "resid_sd": 0.2768,
+          "rmse": 0.2758,
+          "aic": -384.39,
+          "bic": -381.379,
+          "loocv_rmse": 0.2777,
+          "bandwidth": ""
+        },
+        "linear": {
+          "pool": "4pool",
+          "model": "linear",
+          "n_params": 2,
+          "r2": 0.0095,
+          "adj_r2": 0.0028,
+          "resid_sd": 0.2764,
+          "rmse": 0.2745,
+          "aic": -383.823,
+          "bic": -377.802,
+          "loocv_rmse": 0.2782,
+          "bandwidth": ""
+        },
+        "quadratic": {
+          "pool": "4pool",
+          "model": "quadratic",
+          "n_params": 3,
+          "r2": 0.046,
+          "adj_r2": 0.033,
+          "resid_sd": 0.2721,
+          "rmse": 0.2694,
+          "aic": -387.456,
+          "bic": -378.424,
+          "loocv_rmse": 0.2744,
+          "bandwidth": ""
+        },
+        "local_linear": {
+          "pool": "4pool",
+          "model": "local_linear",
+          "n_params": "",
+          "r2": "",
+          "adj_r2": "",
+          "resid_sd": "",
+          "rmse": "",
+          "aic": "",
+          "bic": "",
+          "loocv_rmse": 0.2718,
+          "bandwidth": 0.5
+        }
+      },
+      "quadratic_turning_point": {
+        "estimate": 10.5307,
+        "boot_ci95": [
+          8.7081,
+          11.1236
+        ],
+        "turn_in_range_share": 0.9856,
+        "share_concave_bootstrap": 0.9898
+      },
+      "hypotheses": {
+        "A_monotone_decreasing": {
+          "supported": false,
+          "p_linear": 0.2352,
+          "slope_ci95": [
+            -0.0675,
+            0.0138
+          ]
+        },
+        "B_monotone_increasing": {
+          "supported": false,
+          "p_linear": 0.2352,
+          "slope_ci95": [
+            -0.0675,
+            0.0138
+          ]
+        },
+        "C_inverted_u": {
+          "supported": false,
+          "supported_unadjusted": true,
+          "strength": "weak",
+          "quadratic_b2_ci95": [
+            -0.0568,
+            -0.0059
+          ],
+          "quadratic_F_p": 0.019,
+          "holm_adjusted_p": 0.057,
+          "turning_point_ci95": [
+            8.7081,
+            11.1236
+          ],
+          "turn_in_range_share": 0.9856,
+          "loocv_rmse": {
+            "linear": 0.2782,
+            "quadratic": 0.2744,
+            "local_linear": 0.2718
+          }
+        }
+      }
+    }
+  }
+}

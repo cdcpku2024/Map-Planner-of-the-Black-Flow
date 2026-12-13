@@ -1,0 +1,11 @@
+﻿pool,model,term,estimate_full,event_mean,event_sd,event_ci95_lo,event_ci95_hi
+5pool,linear,intercept,0.5274,0.5479,0.006,0.5368,0.5601
+5pool,linear,Q_centered,-0.0235,-0.0262,0.0066,-0.0392,-0.0137
+5pool,quadratic,intercept,0.5651,0.5843,0.007,0.5706,0.5984
+5pool,quadratic,Q_centered,-0.0187,-0.0215,0.0068,-0.0351,-0.0086
+5pool,quadratic,Q_centered^2,-0.0335,-0.0323,0.0044,-0.0405,-0.0233
+4pool,linear,intercept,0.3366,0.3599,0.0065,0.3473,0.373
+4pool,linear,Q_centered,-0.0253,-0.0286,0.0068,-0.0418,-0.0158
+4pool,quadratic,intercept,0.3722,0.3937,0.0076,0.379,0.4086
+4pool,quadratic,Q_centered,-0.0208,-0.0243,0.0069,-0.0379,-0.0114
+4pool,quadratic,Q_centered^2,-0.0315,-0.03,0.0044,-0.038,-0.0213
