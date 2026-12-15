@@ -1,5 +1,9 @@
 # 《沉沦者的黑流树海》路线规划：规则、模型与四人分工
 
+> **当前课程报告采用单层 v2。** [正式规则](game.md) · [报告大纲](schema.md) · [仿真与数据](sim_v2_one_layer/README.md) · [§2 方差分解](variance_analysis/README.md) · [§3 地图质量与条件方差](final_report/section_3_compact_draft.md) · [§4 风险与稳健性](risk_analysis/README.md)
+>
+> 下文保留早期两层规则候选稿，供查阅设计演变。
+
 > 版本：v1.4（规则候选稿）
 > 本版改动：旅行绒估价改为按移动步数增长，喷气背包移动也计入；其余同 v1.3。
 > 用途：组内未玩过游戏的成员阅读；也可整份粘贴给 AI 作为初始提示词。
